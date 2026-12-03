@@ -65,3 +65,30 @@ function parent(value)
 
     return string.slice(value, 0, position)
 }
+
+function join(base, value)
+{
+    if (base == "")
+    {
+        return value
+    }
+
+    if (value == "")
+    {
+        return base
+    }
+
+    if (string.charAt(value, 0) == "/")
+    {
+        return value
+    }
+
+    create length = string.length(base)
+
+    if (string.charAt(base, length - 1) == "/")
+    {
+        return base + value
+    }
+
+    return base + "/" + value
+}

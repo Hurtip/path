@@ -78,7 +78,7 @@ function join(base, value)
         return base
     }
 
-    if (string.charAt(value, 0) == "/")
+    if (isAbsolute(value))
     {
         return value
     }

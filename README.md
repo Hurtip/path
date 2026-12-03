@@ -81,6 +81,7 @@ path/
 
 ## Documentação
 
+- [Wiki oficial da Path](https://github.com/Hurtip/path/wiki)
 - [Estado de desenvolvimento](docs/development-status.md)
 - [Histórico de alterações](CHANGELOG.md)
 - [Repositório oficial da Hurtip](https://github.com/Hurtip/Hurtip)

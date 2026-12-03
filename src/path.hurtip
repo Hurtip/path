@@ -48,3 +48,20 @@ function stem(value)
 
     return string.slice(name, 0, position)
 }
+
+function parent(value)
+{
+    create position = string.lastIndexOf(value, "/")
+
+    if (position == -1)
+    {
+        return ""
+    }
+
+    if (position == 0)
+    {
+        return "/"
+    }
+
+    return string.slice(value, 0, position)
+}

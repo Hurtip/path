@@ -82,7 +82,7 @@ path/
 ## Documentation
 
 - [Development status](docs/development-status.md)
-- [Changelog](CHANGELOG.md)
+- [Changelog](CHANGELOG.en.md)
 - [Official Hurtip repository](https://github.com/Hurtip/Hurtip)
 
 ## Contributing

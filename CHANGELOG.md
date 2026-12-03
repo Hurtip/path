@@ -1,5 +1,7 @@
 # Changelog
 
+**Português** | [English](CHANGELOG.en.md)
+
 Todas as alterações relevantes da biblioteca Path serão documentadas neste
 arquivo.
 

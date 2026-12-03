@@ -102,3 +102,13 @@ function hasExtension(value, expected)
 
     return extension(value) == expected
 }
+
+function isAbsolute(value)
+{
+    if (value == "")
+    {
+        return false
+    }
+
+    return string.charAt(value, 0) == "/"
+}

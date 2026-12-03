@@ -92,3 +92,13 @@ function join(base, value)
 
     return base + "/" + value
 }
+
+function hasExtension(value, expected)
+{
+    if (expected == "")
+    {
+        return false
+    }
+
+    return extension(value) == expected
+}

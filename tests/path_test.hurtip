@@ -1,0 +1,37 @@
+load "../src/path.hurtip"
+
+view(path.filename("/home/user/foto.png"))
+view(path.filename("foto.png"))
+view(path.filename("Downloads/Imagens/banner.jpg"))
+view(path.filename("/arquivo.txt"))
+view(path.filename("/"))
+view(path.filename(""))
+view(path.filename("/home/user/"))
+view(path.filename("/Imagens/coração.png"))
+
+view("=== Extension ===")
+
+view(path.extension("/home/user/foto.png"))
+view(path.extension("backup.tar.gz"))
+view(path.extension("README"))
+view(path.extension(".gitignore"))
+view(path.extension("arquivo."))
+view(path.extension("/home/user.v1/arquivo"))
+view(path.extension("FOTO.PNG"))
+view(path.extension(""))
+view(path.extension("/"))
+view(path.extension("coração.png"))
+
+view("=== Stem ===")
+
+view(path.stem("/home/user/foto.png"))
+view(path.stem("backup.tar.gz"))
+view(path.stem("README"))
+view(path.stem(".gitignore"))
+view(path.stem(".config.json"))
+view(path.stem("arquivo."))
+view(path.stem(""))
+view(path.stem("/"))
+view(path.stem("coração.png"))
+view(path.stem("."))
+view(path.stem(".."))

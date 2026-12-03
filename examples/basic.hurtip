@@ -1,0 +1,21 @@
+load "../src/path.hurtip"
+
+create file = "/home/user/Documents/report.pdf"
+create directory = "/home/user/Downloads"
+
+// Extract path components
+view("Filename:", path.filename(file))
+view("Extension:", path.extension(file))
+view("Stem:", path.stem(file))
+view("Parent:", path.parent(file))
+
+// Combine paths
+view("Joined path:", path.join(directory, "image.png"))
+
+// Check file extensions
+view("Has PDF extension:", path.hasExtension(file, "pdf"))
+view("Has PNG extension:", path.hasExtension(file, "png"))
+
+// Check path types
+view("Is absolute:", path.isAbsolute(file))
+view("Is relative path absolute:", path.isAbsolute("Documents/report.pdf"))

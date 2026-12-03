@@ -1,0 +1,114 @@
+import "string"
+
+function filename(value)
+{
+    create position = string.lastIndexOf(value, "/")
+
+    if (position == -1)
+    {
+        return value
+    }
+
+    return string.slice(value, position + 1, string.length(value))
+}
+
+function extension(value)
+{
+    create name = filename(value)
+    create position = string.lastIndexOf(name, ".")
+
+    if (position <= 0)
+    {
+        return ""
+    }
+
+    return string.slice(name, position + 1, string.length(name))
+}
+
+function stem(value)
+{
+    create name = filename(value)
+
+    if (name == ".")
+    {
+        return name
+    }
+
+    if (name == "..")
+    {
+        return name
+    }
+
+    create position = string.lastIndexOf(name, ".")
+
+    if (position <= 0)
+    {
+        return name
+    }
+
+    return string.slice(name, 0, position)
+}
+
+function parent(value)
+{
+    create position = string.lastIndexOf(value, "/")
+
+    if (position == -1)
+    {
+        return ""
+    }
+
+    if (position == 0)
+    {
+        return "/"
+    }
+
+    return string.slice(value, 0, position)
+}
+
+function join(base, value)
+{
+    if (base == "")
+    {
+        return value
+    }
+
+    if (value == "")
+    {
+        return base
+    }
+
+    if (isAbsolute(value))
+    {
+        return value
+    }
+
+    create length = string.length(base)
+
+    if (string.charAt(base, length - 1) == "/")
+    {
+        return base + value
+    }
+
+    return base + "/" + value
+}
+
+function hasExtension(value, expected)
+{
+    if (expected == "")
+    {
+        return false
+    }
+
+    return extension(value) == expected
+}
+
+function isAbsolute(value)
+{
+    if (value == "")
+    {
+        return false
+    }
+
+    return string.charAt(value, 0) == "/"
+}
